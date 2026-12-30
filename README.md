@@ -1,4 +1,4 @@
-# Robinson Wesonga — Portfolio
+# Robinson Opondo — Portfolio
 A redesigned five-page responsive portfolio using an orange, black and white visual identity.
 
 ## Pages
